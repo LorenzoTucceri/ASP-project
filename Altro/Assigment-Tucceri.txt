@@ -1,0 +1,12 @@
+Si consideri una citta' (inventata o -meglio- presa da maps), si selezionino un insieme di hotel e due edifici interessanti (ad esempio ciacuno dei due potrebb essere un museo, un teatro, un palazzetto, ecc.) Sono note le distanze a piedi tra gli hotel e i due edifici scelti, i costi delle camere, il numero
+massimo di camere in ciascun hotel. Ci sono P persone da sistemare negli hotel in t giorni consecutivi (immagina un festival di Jazz a teatro, un evento presso un museo o una competizione sportiva). Ogni giorno ogni persona deve andare in entrambe le sedi ripassando sempre dall’hotel. Ogni persona
+fornisce i giorni consecutivi tra 1 e t (anche tutti) in cui sara' presente, quanto e' disposto a pagare al massimo totalmente e quanti km a piedi e' disposto a fare ogni giorno.
+Il problema e' schedulare le persone negli hotel risolvendo due problematiche distinte:
+(a) minimizzare i km a piedi percorsi,
+(b) minimizzare i costi totali,
+il tutto tenendo conto delle preferenze espresse dalle persone.
+
+Si richiede di: scrivere un programma ASP che risolva il problema; fornire il codice, una relazione che lo accompagna spiegando il codice e le scelte progettuali, e una serie di esperimenti su istanze create per l'occasione.
+
+Nelle istanze per gli esperimenti tenere fissa la citta' ma cambiare i prezzi e le camere libere degli hotel, il numero
+di persone e le loro richieste. 
